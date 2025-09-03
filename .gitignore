@@ -1,0 +1,74 @@
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+/tmp/
+%TEMP%/
+.tmp/
+
+# Configuration files (keep examples, ignore actual configs)
+config/laptop-config.ps1
+config/server-config.sh
+config/ssh-config
+
+# User-specific configurations
+config/repositories.txt
+local-config.*
+my-config.*
+
+# Sensitive data
+*.key
+*.pem
+.ssh/id_*
+.ssh/known_hosts
+
+# PowerShell
+*.ps1xml
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+
+# Test files and results
+test-results/
+*.test
+coverage/
+
+# Build artifacts
+dist/
+build/
+*.zip
+*.tar.gz
+
+# Local customizations and user-specific files
+local-*
+custom-*
+user-*
+personal-*
+
+# Runtime data
+pids/
+*.pid
+*.lock
+
+# Dependency directories
+node_modules/
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store?
+ehthumbs.db
+Icon?
